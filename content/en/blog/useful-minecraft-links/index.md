@@ -1,7 +1,7 @@
 ---
 title: Useful Minecraft Links (personal awesome-minecraft)
 date: 2024-04-08T18:01:39.563Z
-lastmod: 2025-07-03T17:49:30.365Z
+lastmod: 2026-12-08T17:09:27.168Z
 draft: false
 image: useful-minecraft-links/img/thumbnail.jpg
 author: XXL Steve
@@ -270,6 +270,7 @@ Worlds
 - [Chunker](https://chunker.app/) - Minecraft world converter (endorsed by Mojang)
 - [uNmINeD](https://unmined.net/) - an easy to use and fast Minecraft world viewer and mapper tool (supports Java & Bedrock worlds)
 - [Amidst](https://github.com/toolbox4minecraft/amidst) - a tool to display an overview of a Minecraft seed
+- [Arnis](https://arnismc.com/) - turns any place on Earth into a playable Minecraft world using real map data
 - 🌐 [MCSeeder](https://www.mcseeder.com/) - an online tool to display an overview of a Minecraft seed
 - 🌐 [World Size Calculator](https://onlinemo.de/world) - calculate Java worlds' disk size
 - 🌐 [Chunkbase](https://www.chunkbase.com/apps/) - find structures from a seed

@@ -1,1 +1,21 @@
-{"taxonomy":{"tags":["Minecraft","Minecraft Bedrock","Other","Tutorial","v1.14","v1.16","v1.17","v1.18"],"categories":["Addon","Blog","Creation","Map","Resource Pack"]}}
+{
+  "taxonomy": {
+    "categories": [
+      "Addon",
+      "Blog",
+      "Creation",
+      "Map",
+      "Resource Pack"
+    ],
+    "tags": [
+      "Minecraft",
+      "Minecraft Bedrock",
+      "Other",
+      "Tutorial",
+      "v1.14",
+      "v1.16",
+      "v1.17",
+      "v1.18"
+    ]
+  }
+}
